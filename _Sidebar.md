@@ -2,3 +2,4 @@
 
 **Journals**
 * [Dustin's Journal](https://github.com/justsully0/CIS467-Ysanne/wiki/Dustin's-Journal)
+* [Justin's Journal](https://github.com/justsully0/CIS467-Ysanne/wiki/Justin's-Journal)
